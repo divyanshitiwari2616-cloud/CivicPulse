@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlmodel
+bcrypt
+passlib
+python-jose[cryptography]
