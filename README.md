@@ -46,3 +46,23 @@ http://127.0.0.1:8000/docs
 ## Project Purpose
 
 This project demonstrates REST API development, authentication, database operations, train management and reservation logic.
+
+## Project Screenshots
+
+### 1. API Documentation
+![Swagger Overview](screenshots/01-swagger-overview.png)
+
+### 2. Passenger Registration
+![Registration](screenshots/02-registration.png)
+
+### 3. Admin Train Management
+![Admin Trains](screenshots/03-admin-trains.png)
+
+### 4. Train Search
+![Train Search](screenshots/04-train-search.png)
+
+### 5. Ticket Booking
+![Ticket Booking](screenshots/05-ticket-booking.png)
+
+### 6. Ticket Cancellation
+![Cancellation](screenshots/06-cancellation.png)
